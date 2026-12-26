@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>To-Do List App</title>
+<style>
+body { font-family: Arial; background: #f4f4f4; }
+.box { width: 90%; max-width: 500px; margin: 30px auto; background: white; padding: 20px; border-radius: 10px; }
+h1 { text-align: center; color: #6a1b9a; }
+input, button { padding: 10px; margin: 5px 0; }
+button { background: #6a1b9a; color: white; border: none; border-radius: 5px; }
+.task { background: #eee; padding: 10px; margin: 8px 0; border-radius: 5px; }
+.delete { background: red; float: right; }
+</style>
+</head>
+<body>
+<div class="box">
+<h1>My To-Do List</h1>
+<h3>Add New Task</h3>
+<input type="text" placeholder="Enter task">
+<input type="date">
+<button>Add Task</button>
+<h3>My Tasks</h3>
+<div class="task"><input type="checkbox"> Complete HTML Assignment <br>Deadline: 2026-12-30 <button class="delete">Delete</button></div>
+<div class="task"><input type="checkbox"> Learn CSS <br>Deadline: 2027-01-02 <button class="delete">Delete</button></div>
+<div class="task"><input type="checkbox"> Practice JavaScript <br>Deadline: 2027-01-05 <button class="delete">Delete</button></div>
+</div>
+</body>
+</html>
